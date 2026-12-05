@@ -4,10 +4,19 @@
 Writes one original poem to $MAKEFUN_OUTPUT_DIR/entry.txt.
 Pure standard library, deterministic: the same poem on every run,
 no clock, no network, no randomness.
+
+Why this poem: of five drafts, "2:14 a.m." won the tournament because it
+shows the unsent message through one concrete scene (a thumb hovering over
+send, the backspace erasing a whole written life) instead of explaining the
+feeling — and ends on the alternate self who pressed send, so the message
+stays alive as a possibility rather than only a loss.
 """
 
 import os
 
+# The winning poem, kept as one fixed constant so the entry is byte-identical
+# on every run: a 2 a.m. draft that is typed, erased, and never sent — until
+# the closing stanza imagines the version of the speaker who pressed send.
 ENTRY_TEXT = """2:14 a.m.
 
 The cursor blinks where my thumb stopped,
